@@ -42,3 +42,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [list: Keep unused cells from holding a shortened list scrolled past its end](list-cells-past-end/README.md)
 - [apple: Measure text cut at a line break with its ellipsis](apple-hard-break-width/README.md)
 - [android: Show the outline of a view that clips its content](android-clipped-outline/README.md)
+- [android: Start text with letter spacing at its edge on Android 15](android-letter-spacing-start/README.md)
