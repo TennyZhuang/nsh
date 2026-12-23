@@ -35,3 +35,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [web: Start a horizontal right-to-left list at its right](web-rtl-list/README.md)
 - [linux: Fade the right side of a right-to-left list](linux-rtl-fade/README.md)
 - [ios: Keep a scroll view's shaped borders at its edges](ios-scroll-border/README.md)
+- [android: Keep every character that fits before a line break's ellipsis](android-hard-break-ellipsis/README.md)
