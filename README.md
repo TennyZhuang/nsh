@@ -23,3 +23,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [core: Scroll to the end of the content inside the trailing border](core-scroll-end-border/README.md)
 - [text: Keep the next paragraph off a cut line on macOS and iOS](apple-clamp-hard-break/README.md)
 - [core: Start short right-to-left scroll content at the right](core-rtl-short-scroll/README.md)
+- [core: Open a right-to-left scroll view at its `contentOffset`](core-rtl-content-offset/README.md)
