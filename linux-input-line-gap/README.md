@@ -10,6 +10,12 @@ The boxes differ from Chrome's: Chrome makes lines with Chinese taller, and roun
 
 ## One Chinese character or emoji in a Latin paragraph
 
-`<Text>`, then the multi-line input on `main`, in this change as first reviewed, and now. As reviewed, one Chinese character squeezed the whole paragraph; now only its own characters are fitted to the line.
+`<Text>`, then the multi-line input on `main`, in this change as first reviewed, and in a later version, which looks the same here. As reviewed, one Chinese character squeezed the whole paragraph; now only its own characters are fitted to the line.
 
 ![one character](one-character.png)
+
+## Which lines keep their spacing
+
+`main`, this change as reviewed before, and now, where the line heights no longer depend on the width. Beside a long Latin phrase, wrapped lines of Chinese alone are set tighter.
+
+![Four mixed paragraphs](looks.png)
