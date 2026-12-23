@@ -15,3 +15,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [linux: Draw a view's border under its children](linux-border-order/README.md)
 - [linux: Shift the baseline of spans with verticalAlign](linux-baseline-shift/README.md)
 - [web: Draw inset shadows inside the border](web-inset-shadow/README.md)
+- [web: Justify text](web-text-justify/README.md)
