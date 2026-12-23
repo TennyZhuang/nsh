@@ -10,3 +10,6 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [core: Capitalize the word after a hyphen or other punctuation](core-capitalize/README.md)
 - [web: Lay out an empty text as a line of its own style](web-empty-text/README.md)
 - [linux: Hang every space at the end of a line](linux-wrap-spaces/README.md)
+- [linux: Draw the text after a tab at its tab stop](linux-tabs/README.md)
+- [linux: Keep the line height on lines without text](linux-empty-text/README.md)
+- [linux: Draw a view's border under its children](linux-border-order/README.md)
