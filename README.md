@@ -16,3 +16,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [linux: Shift the baseline of spans with verticalAlign](linux-baseline-shift/README.md)
 - [web: Draw inset shadows inside the border](web-inset-shadow/README.md)
 - [web: Justify text](web-text-justify/README.md)
+- [web: Keep a scroll view's border on its edges](web-scroll-border/README.md)
