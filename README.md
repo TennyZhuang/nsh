@@ -28,3 +28,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [core: Fit a box to its content's percentages](core-percent-in-hug/README.md)
 - [macos: Keep a `drop-shadow()` when the appearance changes](macos-drop-shadow/README.md)
 - [ios: Draw `none` and `scale-down` images at their natural size](ios-image-natural/README.md)
+- [web: Draw `none` and `scale-down` images at their size in points](web-image-density/README.md)
