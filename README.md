@@ -39,3 +39,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [linux: Draw no stray box after an ellipsis at a line break](linux-cut-ellipsis/README.md)
 - [android: Keep a right-to-left list's fade lengths on their sides](android-rtl-list-fade/README.md)
 - [core: Scroll right-to-left content before it shrinks](core-rtl-shrink/README.md)
+- [list: Keep unused cells from holding a shortened list scrolled past its end](list-cells-past-end/README.md)
