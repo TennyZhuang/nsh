@@ -20,3 +20,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [linux: Count the font's line gap in a multi-line Input's lines](linux-input-line-gap/README.md)
 - [web: Show a short list whose offset is past its end](web-list-offset-past-end/README.md)
 - [web: Scroll to both ends in a right-to-left app](web-rtl-scroll/README.md)
+- [core: Scroll to the end of the content inside the trailing border](core-scroll-end-border/README.md)
