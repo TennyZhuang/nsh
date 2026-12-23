@@ -33,3 +33,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [android: Draw `none` and `scale-down` images at their natural size](android-image-natural/README.md)
 - [android: Draw dashed and dotted borders on sides that differ](android-uneven-dashed-borders/README.md)
 - [web: Start a horizontal right-to-left list at its right](web-rtl-list/README.md)
+- [linux: Fade the right side of a right-to-left list](linux-rtl-fade/README.md)
