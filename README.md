@@ -26,3 +26,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [core: Open a right-to-left scroll view at its `contentOffset`](core-rtl-content-offset/README.md)
 - [core: Keep a list's cells inside its borders](core-list-border/README.md)
 - [core: Fit a box to its content's percentages](core-percent-in-hug/README.md)
+- [macos: Keep a `drop-shadow()` when the appearance changes](macos-drop-shadow/README.md)
