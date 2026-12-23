@@ -13,3 +13,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [linux: Draw the text after a tab at its tab stop](linux-tabs/README.md)
 - [linux: Keep the line height on lines without text](linux-empty-text/README.md)
 - [linux: Draw a view's border under its children](linux-border-order/README.md)
+- [linux: Shift the baseline of spans with verticalAlign](linux-baseline-shift/README.md)
