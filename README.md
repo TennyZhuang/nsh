@@ -14,3 +14,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [linux: Keep the line height on lines without text](linux-empty-text/README.md)
 - [linux: Draw a view's border under its children](linux-border-order/README.md)
 - [linux: Shift the baseline of spans with verticalAlign](linux-baseline-shift/README.md)
+- [web: Draw inset shadows inside the border](web-inset-shadow/README.md)
