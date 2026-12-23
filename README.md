@@ -31,3 +31,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [web: Draw `none` and `scale-down` images at their size in points](web-image-density/README.md)
 - [core: Keep an image at its natural size in a box sized by its content](core-image-in-hug/README.md)
 - [android: Draw `none` and `scale-down` images at their natural size](android-image-natural/README.md)
+- [android: Draw dashed and dotted borders on sides that differ](android-uneven-dashed-borders/README.md)
