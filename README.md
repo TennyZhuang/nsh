@@ -8,3 +8,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [Tricky layout and typesetting cases, against plain HTML and CSS](style-cases/README.md)
 - [core: Size an `aspectRatio` box by the size it is flexed to](core-aspect-ratio/README.md)
 - [core: Capitalize the word after a hyphen or other punctuation](core-capitalize/README.md)
+- [web: Lay out an empty text as a line of its own style](web-empty-text/README.md)
