@@ -38,3 +38,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [android: Keep every character that fits before a line break's ellipsis](android-hard-break-ellipsis/README.md)
 - [linux: Draw no stray box after an ellipsis at a line break](linux-cut-ellipsis/README.md)
 - [android: Keep a right-to-left list's fade lengths on their sides](android-rtl-list-fade/README.md)
+- [core: Scroll right-to-left content before it shrinks](core-rtl-shrink/README.md)
