@@ -27,3 +27,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [core: Keep a list's cells inside its borders](core-list-border/README.md)
 - [core: Fit a box to its content's percentages](core-percent-in-hug/README.md)
 - [macos: Keep a `drop-shadow()` when the appearance changes](macos-drop-shadow/README.md)
+- [ios: Draw `none` and `scale-down` images at their natural size](ios-image-natural/README.md)
