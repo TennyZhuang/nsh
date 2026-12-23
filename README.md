@@ -25,3 +25,4 @@ What a change does to what NSH draws, against the web. The pages of the gallery 
 - [core: Start short right-to-left scroll content at the right](core-rtl-short-scroll/README.md)
 - [core: Open a right-to-left scroll view at its `contentOffset`](core-rtl-content-offset/README.md)
 - [core: Keep a list's cells inside its borders](core-list-border/README.md)
+- [core: Fit a box to its content's percentages](core-percent-in-hug/README.md)
