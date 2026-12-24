@@ -19,3 +19,9 @@ The boxes differ from Chrome's: Chrome makes lines with Chinese taller, and roun
 `main`, this change as reviewed before, and now, where the line heights no longer depend on the width. Beside a long Latin phrase, wrapped lines of Chinese alone are set tighter.
 
 ![Four mixed paragraphs](looks.png)
+
+## Chinese beside Liberation Mono
+
+Paragraphs of Chinese with a URL, in Liberation Mono at 13 and 18 px and in Liberation Sans at 16 px: `main`, this change as reviewed at 3ca4a34c7, and now. Lines of Chinese alone ran into each other in Liberation Mono. Liberation Sans looks as before.
+
+![Three paragraphs](mono.png)
