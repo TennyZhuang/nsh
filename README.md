@@ -2,6 +2,8 @@
 
 What a change does to what NSH draws, against the web. The pages of the gallery app are captured with `cargo xtask visual`, on this fork's `visual-parity` branch.
 
+[manifest.json](manifest.json) lists every fix with its PR, platforms, what it was compared with, and its `expected`, `before` and `after` pictures.
+
 - [linux: Count the font's line gap in a natural line height](linux-line-gap/README.md)
 - [xtask: Compare what a platform draws with the web](xtask-visual/README.md)
 - [linux: Draw glyphs past the text's frame](linux-text-clip/README.md)

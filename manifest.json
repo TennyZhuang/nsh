@@ -1,0 +1,1064 @@
+{
+  "format": 1,
+  "repo": "longbridge/nsh",
+  "rule_version": "2026-12-23",
+  "rules": [
+    {
+      "expected_from": "web",
+      "applies_to": "layout and style properties",
+      "rule": "Compare with the same page in a browser (plain HTML and CSS)."
+    },
+    {
+      "expected_from": "native",
+      "applies_to": "line breaking, glyphs, input methods and how controls feel",
+      "rule": "Compare with a plain native app on that platform. Where the maintainers keep the platform's own behaviour, the verdict is `intended`."
+    },
+    {
+      "expected_from": "self",
+      "applies_to": "NSH disagreeing with itself, for example left to right against right to left, or an input against a text",
+      "rule": "Always a bug. In some cases the reference is NSH drawing the right result another way, for example with the ellipsis typed in."
+    }
+  ],
+  "notes": [
+    "The state of a PR is not in this file: read it from GitHub.",
+    "`expected` is null where no reference picture was taken; the README says what is expected.",
+    "Pictures are cut out of `sheet`, which also has the row labels. `sheet` is null where the pictures were taken one by one.",
+    "`platforms` are the ones in the pictures. A fix with `area` core or list can change others too. `drawing` is a drawing of the computed sizes, not a screenshot."
+  ],
+  "cases": [
+    {
+      "id": "android-clipped-outline",
+      "title": "android: Show the outline of a view that clips its content",
+      "area": "android",
+      "platforms": [
+        "android"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7669,
+      "dir": "android-clipped-outline",
+      "readme": "android-clipped-outline/README.md",
+      "pictures": [
+        {
+          "platform": "android",
+          "expected": null,
+          "before": "android-clipped-outline/before.png",
+          "after": "android-clipped-outline/after.png",
+          "sheet": "android-clipped-outline/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "android-hard-break-ellipsis",
+      "title": "android: Keep every character that fits before a line break's ellipsis",
+      "area": "android",
+      "platforms": [
+        "android"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7644,
+      "dir": "android-hard-break-ellipsis",
+      "readme": "android-hard-break-ellipsis/README.md",
+      "pictures": [
+        {
+          "platform": "android",
+          "expected": "android-hard-break-ellipsis/expected.png",
+          "before": "android-hard-break-ellipsis/before.png",
+          "after": "android-hard-break-ellipsis/after.png",
+          "sheet": "android-hard-break-ellipsis/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "android-image-natural",
+      "title": "android: Draw `none` and `scale-down` images at their natural size",
+      "area": "android",
+      "platforms": [
+        "android"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7609,
+      "dir": "android-image-natural",
+      "readme": "android-image-natural/README.md",
+      "pictures": [
+        {
+          "platform": "android",
+          "expected": null,
+          "before": "android-image-natural/before.png",
+          "after": "android-image-natural/after.png",
+          "sheet": "android-image-natural/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "android-letter-spacing-start",
+      "title": "android: Start text with letter spacing at its edge on Android 15",
+      "area": "android",
+      "platforms": [
+        "android"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7673,
+      "dir": "android-letter-spacing-start",
+      "readme": "android-letter-spacing-start/README.md",
+      "pictures": [
+        {
+          "platform": "android",
+          "expected": null,
+          "before": "android-letter-spacing-start/before.png",
+          "after": "android-letter-spacing-start/after.png",
+          "sheet": "android-letter-spacing-start/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "android-rtl-list-fade",
+      "title": "android: Keep a right-to-left list's fade lengths on their sides",
+      "area": "android",
+      "platforms": [
+        "android"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7647,
+      "dir": "android-rtl-list-fade",
+      "readme": "android-rtl-list-fade/README.md",
+      "pictures": [
+        {
+          "platform": "android",
+          "expected": null,
+          "before": "android-rtl-list-fade/before.png",
+          "after": "android-rtl-list-fade/after.png",
+          "sheet": "android-rtl-list-fade/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "android-uneven-dashed-borders",
+      "title": "android: Draw dashed and dotted borders on sides that differ",
+      "area": "android",
+      "platforms": [
+        "android"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7614,
+      "dir": "android-uneven-dashed-borders",
+      "readme": "android-uneven-dashed-borders/README.md",
+      "pictures": [
+        {
+          "platform": "android",
+          "expected": null,
+          "before": "android-uneven-dashed-borders/before.png",
+          "after": "android-uneven-dashed-borders/after.png",
+          "sheet": "android-uneven-dashed-borders/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "apple-clamp-hard-break",
+      "title": "text: Keep the next paragraph off a cut line on macOS and iOS",
+      "area": "apple",
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7557,
+      "dir": "apple-clamp-hard-break",
+      "readme": "apple-clamp-hard-break/README.md",
+      "pictures": [
+        {
+          "platform": "macos",
+          "expected": "apple-clamp-hard-break/expected.png",
+          "before": "apple-clamp-hard-break/before.png",
+          "after": "apple-clamp-hard-break/after.png",
+          "sheet": "apple-clamp-hard-break/before-after.png"
+        },
+        {
+          "platform": "ios",
+          "expected": "apple-clamp-hard-break/ios-expected.png",
+          "before": "apple-clamp-hard-break/ios-before.png",
+          "after": "apple-clamp-hard-break/ios-after.png",
+          "sheet": "apple-clamp-hard-break/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "apple-hard-break-width",
+      "title": "apple: Measure text cut at a line break with its ellipsis",
+      "area": "apple",
+      "platforms": [
+        "ios",
+        "macos"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7667,
+      "dir": "apple-hard-break-width",
+      "readme": "apple-hard-break-width/README.md",
+      "pictures": [
+        {
+          "platform": "ios",
+          "expected": "apple-hard-break-width/expected.png",
+          "before": "apple-hard-break-width/before.png",
+          "after": "apple-hard-break-width/after.png",
+          "sheet": "apple-hard-break-width/before-after.png"
+        },
+        {
+          "platform": "macos",
+          "expected": "apple-hard-break-width/macos-expected.png",
+          "before": "apple-hard-break-width/macos-before.png",
+          "after": "apple-hard-break-width/macos-after.png",
+          "sheet": "apple-hard-break-width/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-aspect-ratio",
+      "title": "core: Size an `aspectRatio` box by the size it is flexed to",
+      "area": "core",
+      "platforms": [
+        "drawing"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7519,
+      "dir": "core-aspect-ratio",
+      "readme": "core-aspect-ratio/README.md",
+      "pictures": [
+        {
+          "platform": "drawing",
+          "expected": "core-aspect-ratio/expected.png",
+          "before": "core-aspect-ratio/before.png",
+          "after": "core-aspect-ratio/after.png",
+          "sheet": "core-aspect-ratio/flexed.png"
+        }
+      ]
+    },
+    {
+      "id": "core-capitalize",
+      "title": "core: Capitalize the word after a hyphen or other punctuation",
+      "area": "core",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7521,
+      "dir": "core-capitalize",
+      "readme": "core-capitalize/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "core-capitalize/expected.png",
+          "before": "core-capitalize/before.png",
+          "after": "core-capitalize/after.png",
+          "sheet": "core-capitalize/capitalize.png"
+        }
+      ]
+    },
+    {
+      "id": "core-image-in-hug",
+      "title": "core: Keep an image at its natural size in a box sized by its content",
+      "area": "core",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7608,
+      "dir": "core-image-in-hug",
+      "readme": "core-image-in-hug/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "core-image-in-hug/expected.png",
+          "before": "core-image-in-hug/before.png",
+          "after": "core-image-in-hug/after.png",
+          "sheet": "core-image-in-hug/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-list-border",
+      "title": "core: Keep a list's cells inside its borders",
+      "area": "core",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7562,
+      "dir": "core-list-border",
+      "readme": "core-list-border/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "core-list-border/expected.png",
+          "before": "core-list-border/before.png",
+          "after": "core-list-border/after.png",
+          "sheet": "core-list-border/before-after.png"
+        },
+        {
+          "platform": "linux",
+          "expected": "core-list-border/linux-expected.png",
+          "before": "core-list-border/linux-before.png",
+          "after": "core-list-border/linux-after.png",
+          "sheet": "core-list-border/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-percent-in-hug",
+      "title": "core: Fit a box to its content's percentages",
+      "area": "core",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7565,
+      "dir": "core-percent-in-hug",
+      "readme": "core-percent-in-hug/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "core-percent-in-hug/expected.png",
+          "before": "core-percent-in-hug/before.png",
+          "after": "core-percent-in-hug/after.png",
+          "sheet": "core-percent-in-hug/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-rtl-content-offset",
+      "title": "core: Open a right-to-left scroll view at its `contentOffset`",
+      "area": "core",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7561,
+      "dir": "core-rtl-content-offset",
+      "readme": "core-rtl-content-offset/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "core-rtl-content-offset/expected.png",
+          "before": "core-rtl-content-offset/before.png",
+          "after": "core-rtl-content-offset/after.png",
+          "sheet": "core-rtl-content-offset/before-after.png"
+        },
+        {
+          "platform": "linux",
+          "expected": "core-rtl-content-offset/linux-expected.png",
+          "before": "core-rtl-content-offset/linux-before.png",
+          "after": "core-rtl-content-offset/linux-after.png",
+          "sheet": "core-rtl-content-offset/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-rtl-short-scroll",
+      "title": "core: Start short right-to-left scroll content at the right",
+      "area": "core",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7559,
+      "dir": "core-rtl-short-scroll",
+      "readme": "core-rtl-short-scroll/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "core-rtl-short-scroll/expected.png",
+          "before": "core-rtl-short-scroll/before.png",
+          "after": "core-rtl-short-scroll/after.png",
+          "sheet": "core-rtl-short-scroll/before-after.png"
+        },
+        {
+          "platform": "linux",
+          "expected": "core-rtl-short-scroll/linux-expected.png",
+          "before": "core-rtl-short-scroll/linux-before.png",
+          "after": "core-rtl-short-scroll/linux-after.png",
+          "sheet": "core-rtl-short-scroll/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-rtl-shrink",
+      "title": "core: Scroll right-to-left content before it shrinks",
+      "area": "core",
+      "platforms": [
+        "ios"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7659,
+      "dir": "core-rtl-shrink",
+      "readme": "core-rtl-shrink/README.md",
+      "pictures": [
+        {
+          "platform": "ios",
+          "expected": null,
+          "before": "core-rtl-shrink/before.png",
+          "after": "core-rtl-shrink/after.png",
+          "sheet": "core-rtl-shrink/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "core-scroll-end-border",
+      "title": "core: Scroll to the end of the content inside the trailing border",
+      "area": "core",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7554,
+      "dir": "core-scroll-end-border",
+      "readme": "core-scroll-end-border/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "core-scroll-end-border/expected.png",
+          "before": "core-scroll-end-border/before.png",
+          "after": "core-scroll-end-border/after.png",
+          "sheet": "core-scroll-end-border/before-after.png"
+        },
+        {
+          "platform": "linux",
+          "expected": "core-scroll-end-border/linux-expected.png",
+          "before": "core-scroll-end-border/linux-before.png",
+          "after": "core-scroll-end-border/linux-after.png",
+          "sheet": "core-scroll-end-border/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "ios-image-natural",
+      "title": "ios: Draw `none` and `scale-down` images at their natural size",
+      "area": "ios",
+      "platforms": [
+        "ios"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7568,
+      "dir": "ios-image-natural",
+      "readme": "ios-image-natural/README.md",
+      "pictures": [
+        {
+          "platform": "ios",
+          "expected": "ios-image-natural/expected.png",
+          "before": "ios-image-natural/before.png",
+          "after": "ios-image-natural/after.png",
+          "sheet": "ios-image-natural/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "ios-scroll-border",
+      "title": "ios: Keep a scroll view's borders and effects at its edges",
+      "area": "ios",
+      "platforms": [
+        "ios"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7632,
+      "dir": "ios-scroll-border",
+      "readme": "ios-scroll-border/README.md",
+      "pictures": [
+        {
+          "platform": "ios",
+          "label": "borders",
+          "expected": null,
+          "before": "ios-scroll-border/before.png",
+          "after": "ios-scroll-border/after.png",
+          "sheet": "ios-scroll-border/before-after.png"
+        },
+        {
+          "platform": "ios",
+          "label": "effects",
+          "expected": "ios-scroll-border/effects-expected.png",
+          "before": "ios-scroll-border/effects-before.png",
+          "after": "ios-scroll-border/effects-after.png",
+          "sheet": "ios-scroll-border/effects.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-baseline-shift",
+      "title": "linux: Shift the baseline of spans with verticalAlign",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7532,
+      "dir": "linux-baseline-shift",
+      "readme": "linux-baseline-shift/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-baseline-shift/expected.png",
+          "before": "linux-baseline-shift/before.png",
+          "after": "linux-baseline-shift/after.png",
+          "sheet": "linux-baseline-shift/shift.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-border-order",
+      "title": "linux: Draw a view's border under its children",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7531,
+      "dir": "linux-border-order",
+      "readme": "linux-border-order/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-border-order/expected.png",
+          "before": "linux-border-order/before.png",
+          "after": "linux-border-order/after.png",
+          "sheet": "linux-border-order/border-order.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-cut-ellipsis",
+      "title": "linux: Draw no stray box after an ellipsis at a line break",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7646,
+      "dir": "linux-cut-ellipsis",
+      "readme": "linux-cut-ellipsis/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": null,
+          "before": "linux-cut-ellipsis/before.png",
+          "after": "linux-cut-ellipsis/after.png",
+          "sheet": "linux-cut-ellipsis/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-empty-text",
+      "title": "linux: Keep the line height on lines without text",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7530,
+      "dir": "linux-empty-text",
+      "readme": "linux-empty-text/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-empty-text/expected.png",
+          "before": "linux-empty-text/before.png",
+          "after": "linux-empty-text/after.png",
+          "sheet": "linux-empty-text/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-input-line-gap",
+      "title": "linux: Count the font's line gap in a multi-line Input's lines",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7547,
+      "dir": "linux-input-line-gap",
+      "readme": "linux-input-line-gap/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-input-line-gap/expected.png",
+          "before": "linux-input-line-gap/before.png",
+          "after": "linux-input-line-gap/after.png",
+          "sheet": "linux-input-line-gap/before-after.png"
+        },
+        {
+          "platform": "linux",
+          "label": "one-character",
+          "expected": "linux-input-line-gap/one-character-expected.png",
+          "before": "linux-input-line-gap/one-character-before.png",
+          "after": "linux-input-line-gap/one-character-after.png",
+          "sheet": "linux-input-line-gap/one-character.png"
+        },
+        {
+          "platform": "linux",
+          "label": "mono",
+          "expected": null,
+          "before": "linux-input-line-gap/mono-before.png",
+          "after": "linux-input-line-gap/mono-after.png",
+          "sheet": "linux-input-line-gap/mono.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-line-gap",
+      "title": "linux: Count the font's line gap in a natural line height",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7500,
+      "dir": "linux-line-gap",
+      "readme": "linux-line-gap/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "label": "el-alert-dialog.light",
+          "expected": "linux-line-gap/el-alert-dialog.light.web.png",
+          "before": "linux-line-gap/el-alert-dialog.light.before.png",
+          "after": "linux-line-gap/el-alert-dialog.light.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-button.light",
+          "expected": "linux-line-gap/el-button.light.web.png",
+          "before": "linux-line-gap/el-button.light.before.png",
+          "after": "linux-line-gap/el-button.light.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-data-table.dark",
+          "expected": "linux-line-gap/el-data-table.dark.web.png",
+          "before": "linux-line-gap/el-data-table.dark.before.png",
+          "after": "linux-line-gap/el-data-table.dark.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-data-table.light",
+          "expected": "linux-line-gap/el-data-table.light.web.png",
+          "before": "linux-line-gap/el-data-table.light.before.png",
+          "after": "linux-line-gap/el-data-table.light.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-list.light",
+          "expected": "linux-line-gap/el-list.light.web.png",
+          "before": "linux-line-gap/el-list.light.before.png",
+          "after": "linux-line-gap/el-list.light.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-slider.light",
+          "expected": "linux-line-gap/el-slider.light.web.png",
+          "before": "linux-line-gap/el-slider.light.before.png",
+          "after": "linux-line-gap/el-slider.light.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-text.light",
+          "expected": "linux-line-gap/el-text.light.web.png",
+          "before": "linux-line-gap/el-text.light.before.png",
+          "after": "linux-line-gap/el-text.light.after.png",
+          "sheet": null
+        },
+        {
+          "platform": "linux",
+          "label": "el-toggle.dark",
+          "expected": "linux-line-gap/el-toggle.dark.web.png",
+          "before": "linux-line-gap/el-toggle.dark.before.png",
+          "after": "linux-line-gap/el-toggle.dark.after.png",
+          "sheet": null
+        }
+      ]
+    },
+    {
+      "id": "linux-rtl-fade",
+      "title": "linux: Fade the right side of a right-to-left list",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7630,
+      "dir": "linux-rtl-fade",
+      "readme": "linux-rtl-fade/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": null,
+          "before": "linux-rtl-fade/before.png",
+          "after": "linux-rtl-fade/after.png",
+          "sheet": "linux-rtl-fade/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-tabs",
+      "title": "linux: Draw the text after a tab at its tab stop",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7529,
+      "dir": "linux-tabs",
+      "readme": "linux-tabs/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-tabs/expected.png",
+          "before": "linux-tabs/before.png",
+          "after": "linux-tabs/after.png",
+          "sheet": "linux-tabs/tabs.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-text-clip",
+      "title": "linux: Draw glyphs past the text's frame",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7505,
+      "dir": "linux-text-clip",
+      "readme": "linux-text-clip/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-text-clip/expected.png",
+          "before": "linux-text-clip/before.png",
+          "after": "linux-text-clip/after.png",
+          "sheet": "linux-text-clip/lines.png"
+        },
+        {
+          "platform": "linux",
+          "label": "tight-line-height",
+          "expected": "linux-text-clip/tight-line-height-expected.png",
+          "before": "linux-text-clip/tight-line-height-before.png",
+          "after": "linux-text-clip/tight-line-height-after.png",
+          "sheet": "linux-text-clip/tight-line-height.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-wrap-spaces",
+      "title": "linux: Hang every space at the end of a line",
+      "area": "linux",
+      "platforms": [
+        "linux"
+      ],
+      "expected_from": "web",
+      "verdict": "intended",
+      "pr": 7528,
+      "dir": "linux-wrap-spaces",
+      "readme": "linux-wrap-spaces/README.md",
+      "pictures": [
+        {
+          "platform": "linux",
+          "expected": "linux-wrap-spaces/expected.png",
+          "before": "linux-wrap-spaces/before.png",
+          "after": "linux-wrap-spaces/after.png",
+          "sheet": "linux-wrap-spaces/spaces.png"
+        }
+      ]
+    },
+    {
+      "id": "list-cells-past-end",
+      "title": "list: Keep unused cells from holding a shortened list scrolled past its end",
+      "area": "list",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "self",
+      "verdict": "bug",
+      "pr": 7663,
+      "dir": "list-cells-past-end",
+      "readme": "list-cells-past-end/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": null,
+          "before": "list-cells-past-end/before.png",
+          "after": "list-cells-past-end/after.png",
+          "sheet": "list-cells-past-end/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "macos-drop-shadow",
+      "title": "macos: Keep a `drop-shadow()` when the appearance changes",
+      "area": "macos",
+      "platforms": [
+        "macos"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7567,
+      "dir": "macos-drop-shadow",
+      "readme": "macos-drop-shadow/README.md",
+      "pictures": [
+        {
+          "platform": "macos",
+          "expected": "macos-drop-shadow/expected.png",
+          "before": "macos-drop-shadow/before.png",
+          "after": "macos-drop-shadow/after.png",
+          "sheet": "macos-drop-shadow/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-empty-text",
+      "title": "web: Lay out an empty text as a line of its own style",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7522,
+      "dir": "web-empty-text",
+      "readme": "web-empty-text/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-empty-text/expected.png",
+          "before": "web-empty-text/before.png",
+          "after": "web-empty-text/after.png",
+          "sheet": "web-empty-text/before-after.png"
+        },
+        {
+          "platform": "web",
+          "label": "treemap",
+          "expected": null,
+          "before": "web-empty-text/treemap-before.png",
+          "after": "web-empty-text/treemap-after.png",
+          "sheet": "web-empty-text/treemap-before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-image-density",
+      "title": "web: Draw `none` and `scale-down` images at their size in points",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7598,
+      "dir": "web-image-density",
+      "readme": "web-image-density/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-image-density/expected.png",
+          "before": "web-image-density/before.png",
+          "after": "web-image-density/after.png",
+          "sheet": "web-image-density/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-inset-shadow",
+      "title": "web: Draw inset shadows inside the border",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7537,
+      "dir": "web-inset-shadow",
+      "readme": "web-inset-shadow/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-inset-shadow/expected.png",
+          "before": "web-inset-shadow/before.png",
+          "after": "web-inset-shadow/after.png",
+          "sheet": "web-inset-shadow/before-after.png"
+        },
+        {
+          "platform": "web",
+          "label": "more",
+          "expected": null,
+          "before": "web-inset-shadow/more-before.png",
+          "after": "web-inset-shadow/more-after.png",
+          "sheet": "web-inset-shadow/more-before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-list-offset-past-end",
+      "title": "web: Show a short list whose offset is past its end",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7549,
+      "dir": "web-list-offset-past-end",
+      "readme": "web-list-offset-past-end/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-list-offset-past-end/expected.png",
+          "before": "web-list-offset-past-end/before.png",
+          "after": "web-list-offset-past-end/after.png",
+          "sheet": "web-list-offset-past-end/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-rtl-list",
+      "title": "web: Start a horizontal right-to-left list at its right",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7629,
+      "dir": "web-rtl-list",
+      "readme": "web-rtl-list/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-rtl-list/expected.png",
+          "before": "web-rtl-list/before.png",
+          "after": "web-rtl-list/after.png",
+          "sheet": "web-rtl-list/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-rtl-scroll",
+      "title": "web: Scroll to both ends in a right-to-left app",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7550,
+      "dir": "web-rtl-scroll",
+      "readme": "web-rtl-scroll/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-rtl-scroll/expected.png",
+          "before": "web-rtl-scroll/before.png",
+          "after": "web-rtl-scroll/after.png",
+          "sheet": "web-rtl-scroll/before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-scroll-border",
+      "title": "web: Keep a scroll view's border on its edges",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7544,
+      "dir": "web-scroll-border",
+      "readme": "web-scroll-border/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-scroll-border/expected.png",
+          "before": "web-scroll-border/before.png",
+          "after": "web-scroll-border/after.png",
+          "sheet": "web-scroll-border/before-after.png"
+        },
+        {
+          "platform": "web",
+          "label": "more",
+          "expected": null,
+          "before": "web-scroll-border/more-before.png",
+          "after": "web-scroll-border/more-after.png",
+          "sheet": "web-scroll-border/more-before-after.png"
+        }
+      ]
+    },
+    {
+      "id": "web-text-justify",
+      "title": "web: Justify text",
+      "area": "web",
+      "platforms": [
+        "web"
+      ],
+      "expected_from": "web",
+      "verdict": "bug",
+      "pr": 7542,
+      "dir": "web-text-justify",
+      "readme": "web-text-justify/README.md",
+      "pictures": [
+        {
+          "platform": "web",
+          "expected": "web-text-justify/expected.png",
+          "before": "web-text-justify/before.png",
+          "after": "web-text-justify/after.png",
+          "sheet": "web-text-justify/before-after.png"
+        }
+      ]
+    }
+  ],
+  "prs_without_pictures": [
+    {
+      "pr": 7494,
+      "title": "xtask: Compare what a platform draws with the web"
+    },
+    {
+      "pr": 7605,
+      "title": "linux: Prepare a paragraph with several fonts in linear time"
+    },
+    {
+      "pr": 7648,
+      "title": "linux: Measure a space over many in the tab stop test"
+    }
+  ]
+}
